@@ -1,0 +1,1 @@
+Welcome to the cheat-gpt wiki! CheatGPT is a free local AI that is desing to do your homework, it is completely local meaning there are no tokens and you have you have infinet usage! How powerful it is depends on your computer. It will always be able to do your homework though.
